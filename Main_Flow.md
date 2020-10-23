@@ -1,4 +1,5 @@
 Server bắt đầu chạy
+
 Với mỗi client kết nối tới thì sẽ chấp nhận kết nối và assign 1 thread xử lý cho client đó
 
 Thread xử lý được lấy từ lớp ClientHandler extends từ lớp Thread
